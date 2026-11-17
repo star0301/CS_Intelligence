@@ -4,13 +4,16 @@ document_type: user_manual_draft
 source_kind: manual_business_review
 recommended_trust: 7
 review_status: business_review_required
-rag_registration: blocked_until_business_review
+rag_registration: review_reference_only
+rag_trust_score: 8
 title: APP 메인 배너·카테고리·추천상품 전시
 service: Tomato POS Back Office ERP
 audience: 매장 APP 전시담당자, 매장 관리자, 고객센터 상담원
 production_baseline: origin/master fbd87125571373e5f55822428748c61191272d3b
 verified_at: 2026-08-21 Asia/Seoul
 source_snapshot_at: 2026-07-16 Asia/Seoul
+source_reverified_at: 2026-11-12 Asia/Seoul
+source_reverified_ref: "origin/master@a9eea885066009534b3c01e607c8ea8d76b606a1"
 program_ids:
   - AppsMainDispC01
   - AppsMainDispC99
@@ -19,7 +22,7 @@ status: draft
 
 # APP 메인 배너·카테고리·추천상품 전시
 
-> 사업팀 검수 전 초안이다. 메인 전시 설정은 고객 화면에 직접 영향을 준다. 공식 승인·원복절차와 고객앱 반영시간을 검수하기 전에는 RAG에 등록하지 않는다.
+> 사업팀 검수 전 초안이다. 메인 전시 설정은 고객 화면에 직접 영향을 준다. 공식 승인·원복절차와 고객앱 반영시간을 검수하기 전에는 확정 절차나 정책으로 안내하지 않는다. RAG에서는 검토 전 참고자료(trust 8)로만 사용한다.
 
 ## 문서 기준과 범위
 
@@ -62,7 +65,7 @@ status: draft
 7. 저장한 뒤 ERP 화면을 다시 조회한다.
 8. 실제 고객앱에서 이미지, 순서, 기간과 링크 이동결과를 확인한다.
 
-저장 전후 이미지와 노출순서를 캡처해 두면 오노출 시 원인 확인에 도움이 된다. 개인정보나 내부 관리 URL은 이미지·링크에 넣지 않는다.
+저장 전후 이미지와 노출순서를 캡처해 두면 오노출 시 원인 확인에 도움이 된다. 이미지 등록 후에는 조회한 목록과 고객앱 노출을 각각 확인한다. 저장 전 임시 미리보기만으로 확정이나 실제 노출을 판단하지 않는다. 개인정보나 내부 관리 URL은 이미지·링크에 넣지 않는다.
 
 ## APP 전단행사와 스마트전단 구분
 

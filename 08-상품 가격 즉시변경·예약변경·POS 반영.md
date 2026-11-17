@@ -4,13 +4,16 @@ document_type: user_manual_draft
 source_kind: manual_business_review
 recommended_trust: 7
 review_status: business_review_required
-rag_registration: blocked_until_business_review
+rag_registration: review_reference_only
+rag_trust_score: 8
 title: 상품 가격 즉시변경·예약변경·POS 반영
 service: Tomato POS Back Office ERP
 audience: 매장 상품·가격담당자, 매장 관리자, 고객센터 상담원
 production_baseline: origin/master fbd87125571373e5f55822428748c61191272d3b
 verified_at: 2026-08-21 Asia/Seoul
 source_snapshot_at: 2026-07-16 Asia/Seoul
+source_reverified_at: 2026-11-12 Asia/Seoul
+source_reverified_ref: "origin/master@a9eea885066009534b3c01e607c8ea8d76b606a1"
 program_ids:
   - GodsGoodsDtlP01
   - GodsGoodsPrcRsrvC01
@@ -21,12 +24,13 @@ status: draft
 
 # 상품 가격 즉시변경·예약변경·POS 반영
 
-> 사업팀 검수 전 초안이다. 미래 예약가격 정리 동작과 가격변경 승인정책을 검수하기 전에는 RAG에 등록하지 않는다.
+> 사업팀 검수 전 초안이다. 미래 예약가격 정리 동작과 가격변경 승인정책을 검수하기 전에는 확정 절차나 정책으로 안내하지 않는다. RAG에서는 검토 전 참고자료(trust 8)로만 사용한다.
 
 ## 문서 기준과 범위
 
 - 검토 작성일은 2026-08-21이다.
 - 기능 근거는 2026-07-16 운영 브랜치 스냅샷과 2026-07-14 CS 확인사항이다.
+- 2026-11-12 운영 브랜치 재대조에서 가격예약 및 POS 전체분 생성 안내를 바꿀 소스 변경은 확인되지 않았다. 실제 POS 수신 여부는 해당 매장에서 별도로 확인한다.
 - 오늘부터 적용할 가격변경, 미래 가격예약과 POS 즉시 반영 절차를 다룬다.
 - 상품행사, 회원지정가, HT 가격 적용과 APP 가격 가감률은 별도 업무다.
 

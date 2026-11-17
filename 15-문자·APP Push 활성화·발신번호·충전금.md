@@ -4,13 +4,16 @@ document_type: user_manual_draft
 source_kind: manual_business_review
 recommended_trust: 7
 review_status: business_review_required
-rag_registration: blocked_until_business_review
+rag_registration: review_reference_only
+rag_trust_score: 8
 title: 문자·APP Push 활성화·발신번호·충전금
 service: Tomato POS Back Office ERP
 audience: 매장 관리자, 메시지 담당자, 대리점·RI 운영자, 고객센터 상담원
-production_baseline: origin/master fbd87125571373e5f55822428748c61191272d3b
+production_baseline: origin/master 1070e97b2749d84c6b59930727eeeaaef240e327
 verified_at: 2026-08-21 Asia/Seoul
 source_snapshot_at: 2026-07-16 Asia/Seoul
+source_reverified_at: 2026-11-12 Asia/Seoul
+source_reverified_ref: "origin/master@a9eea885066009534b3c01e607c8ea8d76b606a1"
 program_ids:
   - TmsMsgNewC01
   - TmsMsgVrtAcntR01
@@ -19,12 +22,13 @@ status: draft
 
 # 문자·APP Push 활성화·발신번호·충전금
 
-> 사업팀 검수 전 초안이다. 활성화·발신번호 승인 요청창구, 충전 반영시간과 환불정책을 검수하기 전에는 RAG에 등록하지 않는다.
+> 사업팀 검수 전 초안이다. 활성화·발신번호 승인 요청창구, 충전 반영시간과 환불정책을 검수하기 전에는 확정 절차나 정책으로 안내하지 않는다. RAG에서는 검토 전 참고자료(trust 8)로만 사용한다.
 
 ## 문서 기준과 범위
 
 - 검토 작성일은 2026-08-21이다.
-- 기능 근거는 2026-07-16 운영 브랜치 스냅샷과 2026-07-13 대표 운영매장 조회다.
+- 기능 근거는 2026-11-12 로컬에서 재확인한 운영 브랜치와 2026-07-13 대표 운영매장 조회다. 실제 배포 빌드와 매장별 최신 개통은 별도 확인이 필요하다.
+- 이번 소스 재대조에서 문자 개통·발신번호·가상계좌 충전 절차를 바꿀 변경은 확인되지 않았다. 신청 상태, 단가 및 잔액은 해당 매장의 현재 화면으로 확인한다.
 - 문자·APP Push의 사용조건, 발신번호 신청·승인과 가상계좌 충전·잔액을 다룬다.
 - 메시지 작성·대상선택·예약발송과 스마트전단 제작은 별도 매뉴얼을 사용한다.
 
@@ -36,6 +40,8 @@ status: draft
 | 문자 | 유료 | 문자서비스 활성화, 승인 발신번호, 충전금, SMS 수신동의와 별도 수신거부 미등록 |
 
 APP Push 단독 발송에는 문자용 발신번호와 충전금이 필요하지 않다. 문자 서비스가 비활성이라고 APP Push까지 동일하게 사용할 수 없다고 단정하지 않는다.
+
+새 메시지 전송 화면에서 Push만 보낼 때는 `대체발송수단`이 `없음`인지 확인한다. `문자`를 대체발송으로 선택하면 문자 승인·발신번호·충전금 조건도 확인한다. RCS·브랜드메시지 탭의 노출은 개통 완료를 의미하지 않는다.
 
 ## 메뉴와 권한 확인
 

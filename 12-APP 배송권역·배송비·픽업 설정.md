@@ -4,13 +4,16 @@ document_type: user_manual_draft
 source_kind: manual_business_review
 recommended_trust: 5
 review_status: business_review_required
-rag_registration: blocked_until_business_review
+rag_registration: review_reference_only
+rag_trust_score: 8
 title: APP 배송권역·배송비·픽업 설정
 service: Tomato POS Back Office ERP
 audience: 매장 관리자, 대리점·RI APP 운영자, 고객센터 상담원
 production_baseline: origin/master fbd87125571373e5f55822428748c61191272d3b
 verified_at: 2026-08-21 Asia/Seoul
 source_snapshot_at: 2026-07-16 Asia/Seoul
+source_reverified_at: 2026-11-12 Asia/Seoul
+source_reverified_ref: "origin/master@a9eea885066009534b3c01e607c8ea8d76b606a1"
 program_ids:
   - AppConfC01
   - AppConfT02
@@ -20,7 +23,7 @@ status: conditional_draft
 
 # APP 배송권역·배송비·픽업 설정
 
-> 조건부 사업팀 검수 초안이다. 입력항목과 화면 검증은 확인했지만 공식 변경 담당자, 이중검수와 잘못 저장했을 때의 복구절차가 미확정이다. 승인받은 담당자 외에는 조회와 정보수집까지만 안내한다.
+> 조건부 사업팀 검수 초안이다. 입력항목과 화면 검증은 확인했지만 공식 변경 담당자, 이중검수와 잘못 저장했을 때의 복구절차가 미확정이다. 승인받은 담당자 외에는 조회와 정보수집까지만 안내한다. RAG에서는 검토 전 참고자료(trust 8)로만 사용한다.
 
 ## 문서 기준과 범위
 
@@ -75,7 +78,9 @@ status: conditional_draft
 - 최소 주문금액
 - 매장 방문 안내문구
 - 상품 준비완료 APP Push 사용 여부와 문구
-- 상품 준비시간: 현재 화면은 약 20분 고정
+- 상품 준비시간: 운영 브랜치의 픽업 설정에서 20~60분을 5분 단위로 선택한다. 조회 값이 없거나 선택지와 맞지 않으면 화면에 20분이 표시되며, 저장할 값이 비어 있으면 20분이 적용된다.
+
+상품 준비시간은 ERP의 설정값이다. 저장한 값은 ERP에서 재조회하고, 고객앱에서 픽업 주문을 별도로 확인한다.
 
 운영 화면에서는 픽업 주문시간과 APP 영업시간 비교 검증이 실행되지 않는다. 저장이 되더라도 두 시간을 수동으로 대조해야 한다.
 

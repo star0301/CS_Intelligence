@@ -4,13 +4,16 @@ document_type: user_manual_draft
 source_kind: manual_business_review
 recommended_trust: 5
 review_status: business_review_required
-rag_registration: blocked_until_business_review
+rag_registration: review_reference_only
+rag_trust_score: 8
 title: APP 사용·주문받기·기본설정
 service: Tomato POS Back Office ERP
 audience: 매장 관리자, 대리점·RI APP 운영자, 고객센터 상담원
 production_baseline: origin/master fbd87125571373e5f55822428748c61191272d3b
 verified_at: 2026-08-21 Asia/Seoul
 source_snapshot_at: 2026-07-16 Asia/Seoul
+source_reverified_at: 2026-11-12 Asia/Seoul
+source_reverified_ref: "origin/master@a9eea885066009534b3c01e607c8ea8d76b606a1"
 program_ids:
   - StmStoreDtlP01
   - StmStoreDtlT02
@@ -20,7 +23,7 @@ status: conditional_draft
 
 # APP 사용·주문받기·기본설정
 
-> 조건부 사업팀 검수 초안이다. APP 사용·주문받기·승인정보는 매장 노출과 주문 가능 여부를 바꾸는 고위험 설정이다. RI·대리점·매장 중 공식 변경 주체와 승인·복구절차가 확정되기 전에는 사용자가 토글하는 절차로 안내하지 않는다.
+> 조건부 사업팀 검수 초안이다. APP 사용·주문받기·승인정보는 매장 노출과 주문 가능 여부를 바꾸는 고위험 설정이다. RI·대리점·매장 중 공식 변경 주체와 승인·복구절차가 확정되기 전에는 사용자가 토글하는 절차로 안내하지 않는다. RAG에서는 검토 전 참고자료(trust 8)로만 사용한다.
 
 공식 신규 활성화 절차와 잘못 변경했을 때의 복구정책은 현재 미확정이다. 이 문서는 확인된 상태조회와 영향범위까지만 설명한다.
 
@@ -28,6 +31,7 @@ status: conditional_draft
 
 - 검토 작성일은 2026-08-21이다.
 - 기능 근거는 2026-07-16 운영 브랜치 스냅샷이다.
+- 2026-11-12 운영 브랜치 재대조에서 APP 기본설정과 사용·주문받기 확인 절차를 바꿀 소스 변경은 확인되지 않았다. 신규 개통의 승인 주체와 순서는 사업팀 확인이 필요하다.
 - APP 활성화 상태와 기본정보를 안전하게 확인하고, APP 기본설정의 항목과 영향범위를 이해하는 데 사용한다.
 - 배송·픽업, 상품전시와 APP 홈 전시는 별도 매뉴얼을 사용한다.
 - Android·iOS 앱의 캐시·색인과 실제 주문 처리는 외부 저장소 범위다.

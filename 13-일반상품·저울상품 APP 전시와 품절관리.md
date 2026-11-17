@@ -4,13 +4,16 @@ document_type: user_manual_draft
 source_kind: manual_business_review
 recommended_trust: 7
 review_status: business_review_required
-rag_registration: blocked_until_business_review
+rag_registration: review_reference_only
+rag_trust_score: 8
 title: 일반상품·저울상품 APP 전시와 품절관리
 service: Tomato POS Back Office ERP
 audience: 매장 APP 상품담당자, 매장 관리자, 고객센터 상담원
 production_baseline: origin/master fbd87125571373e5f55822428748c61191272d3b
 verified_at: 2026-08-21 Asia/Seoul
 source_snapshot_at: 2026-07-16 Asia/Seoul
+source_reverified_at: 2026-11-12 Asia/Seoul
+source_reverified_ref: "origin/master@a9eea885066009534b3c01e607c8ea8d76b606a1"
 program_ids:
   - AppsOnlnDispGoodsC01
   - GodsGoodsScaleNewC01
@@ -19,7 +22,7 @@ status: draft
 
 # 일반상품·저울상품 APP 전시와 품절관리
 
-> 사업팀 검수 전 초안이다. 상품 설정의 ERP 저장 흐름은 확인했지만 APP 분류 요청창구와 Android·iOS 최종 반영시간을 검수하기 전에는 RAG에 등록하지 않는다.
+> 사업팀 검수 전 초안이다. 상품 설정의 ERP 저장 흐름은 확인했지만 APP 분류 요청창구와 Android·iOS 최종 반영시간을 검수하기 전에는 확정 절차나 정책으로 안내하지 않는다. RAG에서는 검토 전 참고자료(trust 8)로만 사용한다.
 
 ## 문서 기준과 범위
 
@@ -36,6 +39,8 @@ status: draft
 | 저울상품 | `저울상품 APP 관리` |
 
 구 저울상품 화면이 아니라 현행 `GodsGoodsScaleNewC01`을 기준으로 한다.
+
+별도 POS 프리셋에서 `신선상품 등록 정보 > 신규`로 연결할 때는 새 상품의 배민 전시가 켜진 상태로 초기화된다. 연결 후 의도한 값인지 확인한다. 기존 연결 상품, 이 문서의 저울상품 화면 전체 또는 주문앱의 실제 노출에 같은 초기값이 적용된다는 뜻은 아니다.
 
 ## 작업 전 확인
 

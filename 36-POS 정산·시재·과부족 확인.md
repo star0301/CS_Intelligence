@@ -4,7 +4,10 @@ document_type: user_manual_draft
 source_kind: manual_business_review
 recommended_trust: 5
 review_status: business_review_required
-rag_registration: blocked_until_business_review
+rag_registration: review_reference_only
+rag_trust_score: 8
+source_reverified_at: 2026-11-12 Asia/Seoul
+source_reverified_ref: "origin/master@a9eea885066009534b3c01e607c8ea8d76b606a1"
 production_baseline: "origin/master@fbd87125571373e5f55822428748c61191272d3b"
 source_snapshot_at: "2026-07-16 13:28:30 +09:00"
 verified_at: 2026-08-21
@@ -13,7 +16,7 @@ title: "POS 정산·시재·과부족 확인"
 
 # POS 정산·시재·과부족 확인
 
-> 이 문서는 사업팀 검수용 초안이다. 누락정산 실행, 마감 취소와 재마감은 원장에 영향을 주는 고위험 작업이므로 검수 완료 전에는 실행절차로 안내하지 않는다.
+> 이 문서는 사업팀 검수용 초안이다. 누락정산 실행, 마감 취소와 재마감은 원장에 영향을 주는 고위험 작업이므로 검수 완료 전에는 실행절차로 안내하지 않는다. RAG에서는 검토 전 참고자료(trust 8)로만 사용한다.
 >
 > 2026-08-21은 문서 작성·검토일이며, 운영 소스 판단은 2026-07-16에 확인한 위 원격 ref 스냅샷을 기준으로 한다.
 

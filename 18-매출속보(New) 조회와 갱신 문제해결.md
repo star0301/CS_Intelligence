@@ -4,7 +4,10 @@ document_type: user_manual_draft
 source_kind: manual_business_review
 recommended_trust: 7
 review_status: business_review_required
-rag_registration: blocked_until_business_review
+rag_registration: review_reference_only
+rag_trust_score: 8
+source_reverified_at: 2026-11-12 Asia/Seoul
+source_reverified_ref: "origin/master@a9eea885066009534b3c01e607c8ea8d76b606a1"
 title: 매출속보(New) 조회와 갱신 문제해결
 service: Tomato POS Back Office ERP
 audience: 매장 관리자, 매출 담당자, 고객센터 상담 에이전트
@@ -40,7 +43,7 @@ keywords:
 
 # 매출속보(New) 조회와 갱신 문제해결
 
-> 이 문서는 사업팀 검수 전 초안이다. 검수가 끝날 때까지 고객 자동답변용 RAG에는 등록하지 않는다.
+> 이 문서는 사업팀 검수 전 초안이다. 검수 완료 전에는 확정 정책이나 절차로 안내하지 않는다. RAG에서는 검토 전 참고자료(trust 8)로만 사용한다.
 
 ## 이 화면은 언제 사용하나요?
 
